@@ -30,9 +30,10 @@ agricultural-equipment-db/
 ├── README.md
 │
 ├── docs/
-│   ├── subject_area.pdf
-│   └── diagrams/
-│       └────── er_diagram.pdf
+│   ├── diagrams/
+│   │   └── er_diagram.pdf
+│   ├── logical_model.md
+│   └── subject_area.pdf
 │
 └── sql/
     ├── schema.sql
@@ -77,8 +78,9 @@ sql/data.sql
 
 В каталоге `docs/` размещены материалы по проектированию базы данных:
 
-- `subject_area.pdf` - описание предметной области, бизнес-процессов и ограничений.
 - `diagrams/er_diagram.pdf` - ER-диаграмма базы данных в нотации Crow's Foot.
+- `logical_model.md` — логическая схема базы данных.
+- `subject_area.pdf` - описание предметной области, бизнес-процессов и ограничений.
 
 ## SQL-скрипты
 
