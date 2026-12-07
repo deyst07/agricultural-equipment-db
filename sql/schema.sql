@@ -66,6 +66,7 @@ CREATE TABLE equipment_models (
     manufacturer_id INTEGER NOT NULL,
     equipment_type_id INTEGER NOT NULL,
     model_name VARCHAR(150) NOT NULL,
+    description TEXT,
 
     CONSTRAINT pk_equipment_models
         PRIMARY KEY (model_id),

@@ -22,7 +22,7 @@
 - **СУБД:** PostgreSQL
 - **Язык запросов:** SQL
 
-## Предварительная структура проекта
+## Структура проекта
 
 ```text
 agricultural-equipment-db/
@@ -36,12 +36,12 @@ agricultural-equipment-db/
 │   └── subject_area.pdf
 │
 └── sql/
-    ├── schema.sql
     ├── data.sql
-    ├── queries.sql
     ├── functions.sql
-    ├── triggers.sql
-    └── tests.sql
+    ├── queries.sql
+    ├── schema.sql
+    ├── tests.sql
+    └── triggers.sql
 ```
 
 ## Запуск проекта
@@ -86,14 +86,14 @@ sql/data.sql
 
 В каталоге `sql/` находятся скрипты для работы с базой данных:
 
+- `data.sql` — заполнение таблиц данными.
 - `schema.sql` — создание структуры базы данных.
 
-Скоро будут готовы:
-- `data.sql` — заполнение таблиц данными.
-- `queries.sql` — SQL-запросы.
+Дополнительные SQL-скрипты находятся в разработке:
 - `functions.sql` — пользовательские функции.
-- `triggers.sql` — триггеры.
+- `queries.sql` — SQL-запросы.
 - `tests.sql` — проверка работы триггеров.
+- `triggers.sql` — триггеры.
 
 ## Автор
 

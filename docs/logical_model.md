@@ -15,6 +15,7 @@ equipment_models(
     manufacturer_id FK,
     equipment_type_id FK,
     model_name,
+    description,
     UNIQUE(manufacturer_id, model_name)
 )
 
